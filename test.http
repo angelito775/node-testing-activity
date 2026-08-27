@@ -1,0 +1,33 @@
+### Get medicines
+
+GET http://localhost:3000/medicines
+
+
+### Add medicine
+
+POST http://localhost:3000/medicines
+Content-Type: application/json
+
+{
+    "id": 2,
+    "name": "Aspirin",
+    "description": "Pain reliever and anti-inflammatory drug",
+    "price": 10.99,
+    "quantity": 100
+}
+
+### Update medicine
+PUT http://localhost:3000/medicines/2
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Biogesic",
+    "description": "Para sa pusong naghihingalog",
+    "price": 10.00,
+    "quantity": 100
+
+}
+
+### Delete medicine
+DELETE http://localhost:3000/medicines/3
