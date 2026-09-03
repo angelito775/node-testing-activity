@@ -1,33 +1,116 @@
-### Get medicines
+### Get home page
+GET http://localhost:3000/
 
-GET http://localhost:3000/medicines
+### Get about page
+GET http://localhost:3000/about
 
+### Get contact page
+GET http://localhost:3000/contact
 
-### Add medicine
+### Get all authors
+GET http://localhost:3000/authors
 
-POST http://localhost:3000/medicines
+### Get author by id
+GET http://localhost:3000/authors/1
+
+### Get author by id
+GET http://localhost:3000/authors/2
+
+### Get author by id
+GET http://localhost:3000/authors/3
+
+### Get all books
+GET http://localhost:3000/books
+
+### Get book by id
+GET http://localhost:3000/books/1
+
+### Get book by id
+GET http://localhost:3000/books/2
+
+### Get book by id
+GET http://localhost:3000/books/3
+### Add book
+POST http://localhost:3000/books
 Content-Type: application/json
 
 {
-    "id": 2,
-    "name": "Aspirin",
-    "description": "Pain reliever and anti-inflammatory drug",
-    "price": 10.99,
-    "quantity": 100
+  "id": 1,
+  "title": "The Hobbit",
+  "author": "JunellManzon",
+  "category": "Fantasy",
+  "publicationYear": 1930,
+  "available": true
 }
 
-### Update medicine
-PUT http://localhost:3000/medicines/2
+### Update book by id in URL
+PUT http://localhost:3000/books/1
 Content-Type: application/json
 
 {
-    "id": 3,
-    "name": "Biogesic",
-    "description": "Para sa pusong naghihingalog",
-    "price": 10.00,
-    "quantity": 100
-
+  "title": "The Lord of the Rings",
+  "author": "Angelito Biandilla",
+  "category": "Fantasy",
+  "publicationYear": 1998,
+  "available": true
 }
 
-### Delete medicine
-DELETE http://localhost:3000/medicines/3
+### Add second book
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "id": 2,
+  "title": "The Legend of Hotdogs",
+  "author": "Angelito Biandilla",
+  "category": "Fantasy",
+  "publicationYear": 1999,
+  "available": true
+}
+
+### Update second book
+PUT http://localhost:3000/books/2
+Content-Type: application/json
+
+{
+  "title": "Hunchies",
+  "author": "Angelito Biandilla",
+  "category": "Fantasy",
+  "publicationYear": 1999,
+  "available": true
+}
+
+### Add third book
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "id": 3,
+  "title": "The Bible",
+  "author": "Isaiah",
+  "category": "Religion",
+  "publicationYear": 200,
+  "available": true
+}
+
+### Update third book
+PUT http://localhost:3000/books/3
+Content-Type: application/json
+
+{
+  "title": "Avatar",
+  "author": "James Cameron",
+  "category": "Religion",
+  "publicationYear": 200,
+  "available": true
+}
+
+### Delete book 1
+DELETE http://localhost:3000/books/1
+
+### Delete book 2
+DELETE http://localhost:3000/books/2
+
+### Delete book 3
+DELETE http://localhost:3000/books/3
+
