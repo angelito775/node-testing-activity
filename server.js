@@ -10,7 +10,7 @@ let authors = [
         name: 'Junell Manzon',
         nationality: 'Filipino',
         genre: 'Fantasy',
-        email: 'junell.manzon@example.com'
+        email: 'junell.manzon@example.coms'
     },
     {
         id: 2,
